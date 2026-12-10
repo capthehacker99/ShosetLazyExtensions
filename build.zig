@@ -61,7 +61,7 @@ pub noinline fn testScript(allocator: std.mem.Allocator, io: std.Io, stdout: *st
         ".lua"
     }) catch return;
     var arr_buf: [32][]const u8 = undefined;
-    var arr = std.ArrayListUnmanaged([]const u8).initBuffer(&arr_buf);
+    var arr: std.ArrayList([]const u8) = .initBuffer(&arr_buf);
     // arr.appendSlice(if(std.mem.eql(u8, script.name, "Cliche Novel")) @as([]const []const u8, &.{ "cmd", "/c", "timeout /NOBREAK /T 30 > nul" }) else @as([]const []const u8, &.{ "cmd", "/c", "timeout /NOBREAK /T 1 > nul" })) catch {};
     arr.appendSliceBounded(&.{ "java", "-jar", "extension-tester.jar", file_path }) catch return;
     arr.appendSliceBounded(args) catch return;
