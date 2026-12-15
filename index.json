@@ -553,6 +553,16 @@
 			"ver": "1.0.0",
 			"libVer": "1.0.0",
 			"md5": "b2c57b1735846cf72b5e4e8a2d368479"
+		},
+		{
+			"name": "OssanTL",
+			"fileName": "OssanTL",
+			"imageURL": "https://ossantl.my.id/wp-content/uploads/2026/10/logo.png",
+			"id": 1003636996,
+			"lang": "en",
+			"ver": "1.0.0",
+			"libVer": "1.0.0",
+			"md5": "8aa0461799cec6512a3c76f94a9ed4bb"
 		}
 	]
 }
