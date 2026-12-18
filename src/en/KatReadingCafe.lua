@@ -93,7 +93,7 @@ local function getPassage(chapterURL)
 		return nil
 	end
 
-	htmlElement:select("script, style, ins, iframe, .adsbygoogle, .code-block, .ep-disclaimer, .ckb-wrap"):remove()
+	htmlElement:select("script, style, ins, iframe, .adsbygoogle, .code-block, .ep-disclaimer, .ckb-wrap, [aria-hidden=\"true\"]"):remove()
 	return pageOfElem(htmlElement, true)
 end
 
