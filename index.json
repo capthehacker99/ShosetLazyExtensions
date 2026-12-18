@@ -563,6 +563,16 @@
 			"ver": "1.0.0",
 			"libVer": "1.0.0",
 			"md5": "8aa0461799cec6512a3c76f94a9ed4bb"
+		},
+		{
+			"name": "Kat Reading Cafe",
+			"fileName": "KatReadingCafe",
+			"imageURL": "https://katreadingcafe.com/wp-content/uploads/2025/01/2717291-2-3-e1737942920628.png.webp",
+			"id": 1263181274,
+			"lang": "en",
+			"ver": "1.0.0",
+			"libVer": "1.0.0",
+			"md5": "4938ffbb8de266d2dc16c691bdcc8de3"
 		}
 	]
 }
