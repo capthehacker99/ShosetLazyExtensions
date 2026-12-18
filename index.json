@@ -573,6 +573,16 @@
 			"ver": "1.0.0",
 			"libVer": "1.0.0",
 			"md5": "4938ffbb8de266d2dc16c691bdcc8de3"
+		},
+		{
+			"name": "Mistmint Haven",
+			"fileName": "MistmintHaven",
+			"imageURL": "https://www.mistminthaven.com/_next/image?url=%2Fimages%2Fmascot_mistmint.png&w=96&q=75",
+			"id": 2076896270,
+			"lang": "en",
+			"ver": "1.0.0",
+			"libVer": "1.0.0",
+			"md5": "af70d9ead8b1ccc8863924ea10afb8cd"
 		}
 	]
 }
